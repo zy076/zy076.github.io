@@ -1,0 +1,58 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "首页",
+    "section": "",
+    "text": "欢迎来到我的个人网站！\n我是一名研究生，目前就读于 华中农业大学。\n本科毕业于 长江大学。\n这个网站是我使用 Quarto 构建的，用来记录学习和展示个人成长。\n\n\n\n\n本科：长江大学\n研究生：华中农业大学\n\n\n\n\n\n我平时喜欢运动，尤其是：\n\n🏓 乒乓球\n\n🏃 跑步\n\n运动让我保持良好的生活状态。\n\n\n\n\n建立这个网站的目的：\n\n学习 Quarto 技术\n记录学习过程\n展示个人成长"
+  },
+  {
+    "objectID": "index.html#教育背景",
+    "href": "index.html#教育背景",
+    "title": "首页",
+    "section": "",
+    "text": "本科：长江大学\n研究生：华中农业大学"
+  },
+  {
+    "objectID": "index.html#我的兴趣",
+    "href": "index.html#我的兴趣",
+    "title": "首页",
+    "section": "",
+    "text": "我平时喜欢运动，尤其是：\n\n🏓 乒乓球\n\n🏃 跑步\n\n运动让我保持良好的生活状态。"
+  },
+  {
+    "objectID": "index.html#学习目标",
+    "href": "index.html#学习目标",
+    "title": "首页",
+    "section": "",
+    "text": "建立这个网站的目的：\n\n学习 Quarto 技术\n记录学习过程\n展示个人成长"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "关于我",
+    "section": "",
+    "text": "大家好，我叫 邹毅，目前是一名研究生。\n\n\n\n\n\n长江大学\n\n\n\n华中农业大学\n\n\n\n\n\n我对以下领域比较感兴趣：\n\n数据分析\n科研学习\n技术工具\n\n我希望通过学习 Quarto 来建立个人网站，并记录自己的学习成长。\n\n\n\n\n在学习之余，我喜欢运动。\n\n\n乒乓球让我保持活力，也是一项非常有趣的运动。\n\n\n\n跑步让我保持健康，也让我在学习之余放松身心。"
+  },
+  {
+    "objectID": "about.html#教育经历",
+    "href": "about.html#教育经历",
+    "title": "关于我",
+    "section": "",
+    "text": "长江大学\n\n\n\n华中农业大学"
+  },
+  {
+    "objectID": "about.html#学习与探索",
+    "href": "about.html#学习与探索",
+    "title": "关于我",
+    "section": "",
+    "text": "我对以下领域比较感兴趣：\n\n数据分析\n科研学习\n技术工具\n\n我希望通过学习 Quarto 来建立个人网站，并记录自己的学习成长。"
+  },
+  {
+    "objectID": "about.html#我的生活",
+    "href": "about.html#我的生活",
+    "title": "关于我",
+    "section": "",
+    "text": "在学习之余，我喜欢运动。\n\n\n乒乓球让我保持活力，也是一项非常有趣的运动。\n\n\n\n跑步让我保持健康，也让我在学习之余放松身心。"
+  }
+]
